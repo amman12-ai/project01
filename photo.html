@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amman</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <link rel="stylesheet" href="all.css">
+
+  <style>
+    .photo_gallary img {
+      border-radius: 5px;
+      transition: transform 0.6s ease, box-shadow 0.4s ease;
+      cursor: pointer;
+    }
+    .photo_gallary img:hover {
+      transform: scale(1.17);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    }
+    .p_ple {
+      color: white;
+      background-color: #6f42c1;
+      text-align: center;
+      margin-top: 10px;
+      padding: 10px;
+      font-weight: 700;
+      border-radius: 10px;
+      transition: background-color 0.4s ease, color 0.4s ease;
+      cursor: pointer;
+    }
+    .p_ple:hover {
+      background-color: #ec210e;
+      color: #fff;
+    }
+    .gallery-title {
+      background: linear-gradient(135deg, #2e37d7, #2756c2);
+      border-radius: 10px;
+      color: white;
+      padding: 10px;
+      font-weight: 700;
+      transition: background-color 0.4s ease;
+      cursor: pointer;
+    }
+    .gallery-title:hover {
+      background: linear-gradient(135deg, #239d5f, #198754);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="container-fluid header-bg py-3 text-light" data-aos="fade-down">
+    <div class="row align-items-center">
+      <div class="col-md-1 text-center">
+        <img src="image/ai3.png" class="img-fluid rounded-pill" width="70" alt="Logo">
+      </div>
+      <div class="col-md-11">
+        <h3 class="mb-0">Aminul Islam Amman</h3>
+        <h5>Roll: 875525</h5>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-sm navbar-dark navbar-bg sticky-top" data-aos="fade-up">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="image/ai3.png" alt="Logo" width="50" height="50" class="me-2 rounded-circle">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="photo.html">Photo Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+
+        <!-- New Departments Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="departmentsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Departments
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="departmentsDropdown">
+            <li><a class="dropdown-item" href="web-development.html">Web Development</a></li>
+            <li><a class="dropdown-item" href="app.html">App Development</a></li>
+            <li><a class="dropdown-item" href="uiux.html">UI / UX Design</a></li>
+            <li><a class="dropdown-item" href="digital.html">Digital Marketing</a></li>
+            <li><a class="dropdown-item" href="cyber.html">Cyber Security</a></li>
+            <li><a class="dropdown-item" href="Employ.html">Our Team</a></li>
+          </ul>
+        </li>
+
+        <!-- Existing More Info Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="moreInfoDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            More Info
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="moreInfoDropdown">
+            <li><a class="dropdown-item" href="serices.html">All Services</a></li>
+            <li><a class="dropdown-item" href="events.html">Events</a></li>
+            <li><a class="dropdown-item" href="downloads.html">Downloads</a></li>
+            <li><a class="dropdown-item" href="faq.html">Faq</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search..." aria-label="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Carousel -->
+  <div id="demo" class="carousel slide position-relative" data-bs-ride="carousel" data-aos="zoom-in">
+    <div class="carousel-inner">
+      <div class="carousel-item active"><img src="image/ab.png" class="d-block w-100 carousel-img" alt="Banner 1"></div>
+      <div class="carousel-item"><img src="image/ab3.1.png" class="d-block w-100 carousel-img" alt="Banner 2"></div>
+      <div class="carousel-item"><img src="image/ab1.2.png" class="d-block w-100 carousel-img" alt="Banner 3"></div>
+    </div>
+
+    <div class="carousel-overlay d-flex align-items-center">
+      <img src="image/amman (2).png" alt="Logo" width="60" height="60" class="me-3 rounded-circle border border-light shadow-sm">
+      <div class="header-site-info text-light">
+        <span id="site-name" class="fw-bold fs-5 d-block">
+          <a href="#" class="text-light text-decoration-none">আমিনুল ইসলাম আম্মান</a>
+        </span>
+        <span id="slogan" class="fs-6">কোটবাড়ি, কুমিল্লা</span>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- Main Body -->
+  <div class="container-fluid my-4">
+    <div class="row">
+
+      <div class="col-lg-8 col-md-12 text-center mb-4" data-aos="fade-left">
+        <div class="container-fluid my-5">
+          <div class="row p-3 rounded shadow">
+            <div class="gallery-title text-center mb-3 fs-4" data-aos="zoom-in">Photo Gallery</div>
+
+            <div class="col-md-4 photo_gallary mb-3"><img src="image/ph1.jpg" class="img-fluid" alt=""></div>
+            <div class="col-md-4 photo_gallary mb-3"><img src="image/ph2.jpg" class="img-fluid" alt=""></div>
+            <div class="col-md-4 photo_gallary mb-3"><img src="image/ph3.jpg" class="img-fluid" alt=""></div>
+            <div class="col-md-4 photo_gallary mb-3"><img src="image/ph4.jpg" class="img-fluid" alt=""></div>
+            <div class="col-md-4 photo_gallary mb-3"><img src="image/ph5.jpg" class="img-fluid" alt=""></div>
+            <div class="col-md-4 photo_gallary mb-3"><img src="image/ph6.jpg" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-lg-4 col-md-12" data-aos="fade-right">
+
+        <div class="p_ple" data-aos="fade-down"><h4>CEO</h4></div>
+        <div class="sidebar text-center mb-3" data-aos="zoom-in">
+          <img src="image/ab4.jpg" class="img-fluid owner-img mb-2" alt="Owner Photo">
+          <p><strong>Aminul Islam Amman</strong></p>
+          <button class="btn btn-primary mb-2" data-bs-toggle="modal" data-bs-target="#ownerModal">More Info</button>
+        </div>
+
+        <div class="p_ple" data-aos="fade-down"><h4>Co-Founder</h4></div>
+        <div class="sidebar text-center mb-3" data-aos="zoom-in-up">
+          <img src="image/WhatsApp Image 2025-10-16 at 22.52.52_a20e86be.jpg" class="img-fluid manager-img mb-2" alt="Co-Founder">
+          <p><strong>Sajid Islam Niloy</strong></p>
+          <button class="btn btn-primary mb-2" data-bs-toggle="modal" data-bs-target="#coFounderModal">More Info</button>
+        </div>
+
+        <div class="p_ple" data-aos="fade-down"><h4>Manager</h4></div>
+        <div class="sidebar text-center mb-3" data-aos="fade-up">
+          <img src="image/ju.jpg" class="img-fluid manager-img mb-2" alt="Manager">
+          <p><strong>Jubayer Islam</strong></p>
+          <button class="btn btn-primary mb-2" data-bs-toggle="modal" data-bs-target="#managerModal">More Info</button>
+        </div>
+
+        <div class="sidebar text-center mb-3" data-aos="flip-left">
+          <h4>Academic Calendar</h4>
+          <iframe src="https://calendar.google.com/calendar/embed?src=en.bd%23holiday%40group.v.calendar.google.com&ctz=Asia%2FDhaka"
+            style="border:0" width="100%" height="280" frameborder="0" scrolling="no"></iframe>
+        </div>
+
+        <div class="sidebar text-center mb-3" data-aos="flip-right">
+          <h4>বাংলাদেশ জাতীয় সংগীত</h4>
+          <audio controls class="mb-3">
+            <source src="image/bd_national_anthem.mp3" type="audio/mp3">
+          </audio>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="container-fluid footer-bg text-light py-4" data-aos="fade-up">
+    <div class="row text-center text-md-start">
+      <div class="col-md-3 mb-3">
+        <p class="mb-0">© 2025 All Rights Reserved.</p>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h5>Footer Menu</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-light">About</a></li>
+          <li><a href="#" class="text-decoration-none text-light">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h5>My Address</h5>
+        <p>Kotbari, Cumilla</p>
+      </div>
+      <div class="col-md-3">
+        <h5>Social Media</h5>
+        <a href="https://www.facebook.com/aminulislam.amman.9" target="_blank" class="text-light me-2"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="https://www.youtube.com/@ammanoffical" target="_blank" class="text-light me-2"><i class="bi bi-youtube fs-4 text-danger"></i></a>
+        <a href="https://www.instagram.com/meowlover321/" target="_blank" class="text-light me-2"><i class="bi bi-instagram fs-4 text-warning"></i></a>
+        <a href="https://x.com/home" target="_blank" class="text-light me-2"><i class="bi bi-twitter fs-4 text-info"></i></a>
+        <a href="https://www.linkedin.com/in/aminulislamamman/" target="_blank" class="text-light me-2"><i class="bi bi-linkedin fs-4 text-primary"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee | Amman Software</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    .navbar-bg {
+      background-color: black !important;
+    }
+
+    .header-bg {
+      background: linear-gradient(90deg, #d946ef, #6366f1);
+      color: white;
+    }
+
+    /* 🌟 Employee Section */
+    .employee-section {
+      background: linear-gradient(135deg, rgba(240, 244, 255, 0.9), rgba(254, 254, 254, 0.9)), 
+                  url("image/team-bg.jpg") center/cover no-repeat;
+      padding: 80px 0;
+    }
+
+    .employee-section h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #0d6efd;
+    }
+
+    .employee-section p {
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    .employee-card {
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+      transition: all 0.4s ease;
+      overflow: hidden;
+    }
+
+    .employee-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+    }
+
+    .employee-card .image-wrapper {
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px 18px 0 0;
+    }
+
+    .employee-card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .employee-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .employee-card .card-body {
+      padding: 25px 15px;
+    }
+
+    .employee-card h5 {
+      color: #0d6efd;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    .employee-card .divider {
+      width: 60px;
+      height: 3px;
+      background: #0d6efd;
+      margin: 8px auto 12px;
+      border-radius: 2px;
+    }
+
+    footer {
+      background-color: #212529;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div class="container-fluid header-bg py-3 text-light">
+    <div class="row align-items-center">
+      <div class="col-md-1 text-center">
+        <img src="image/ai3.png" class="img-fluid rounded-pill" width="70" alt="Logo">
+      </div>
+      <div class="col-md-11">
+        <h3 class="mb-0">Aminul Islam Amman</h3>
+        <h5>Roll: 875525</h5>
+      </div>
+    </div>
+  </div>
+
+ <!-- Navbar -->
+<nav class="navbar navbar-expand-sm navbar-dark navbar-bg sticky-top" data-aos="fade-up">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="image/ai3.png" alt="Logo" width="50" height="50" class="me-2 rounded-circle">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="photo.html">Photo Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+
+        <!-- New Departments Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="departmentsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Departments
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="departmentsDropdown">
+            <li><a class="dropdown-item" href="web-development.html">Web Development</a></li>
+            <li><a class="dropdown-item" href="app.html">App Development</a></li>
+            <li><a class="dropdown-item" href="uiux.html">UI / UX Design</a></li>
+            <li><a class="dropdown-item" href="digital.html">Digital Marketing</a></li>
+            <li><a class="dropdown-item" href="cyber.html">Cyber Security</a></li>
+            <li><a class="dropdown-item" href="Employ.html">Our Team</a></li>
+          </ul>
+        </li>
+
+        <!-- Existing More Info Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="moreInfoDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            More Info
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="moreInfoDropdown">
+            <li><a class="dropdown-item" href="serices.html">All Services</a></li>
+            <li><a class="dropdown-item" href="events.html">Events</a></li>
+            <li><a class="dropdown-item" href="downloads.html">Downloads</a></li>
+            <li><a class="dropdown-item" href="faq.html">Faq</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search..." aria-label="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+  <!--  Employee Section -->
+  <section class="employee-section text-center text-dark">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Our Team</h2>
+      <p class="mb-5">Meet our dedicated team at <strong>Amman Software</strong> — a group of passionate developers, designers, and innovators working together to create exceptional digital experiences. Every project we build reflects our teamwork, creativity, and commitment to excellence.</p>
+
+      <div class="row g-4">
+        <!-- Employee 1 -->
+        <div class="col-md-4">
+          <div class="employee-card position-relative">
+            <div class="image-wrapper">
+              <img src="image/ab4.jpg" alt="Employee 1" class="img-fluid">
+            </div>
+            <div class="card-body">
+              <h5>Aminul Islam Amman</h5>
+              <div class="divider"></div>
+              <p class="text-muted mb-0">Chief Executive Officer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Employee 2 -->
+        <div class="col-md-4">
+          <div class="employee-card position-relative">
+            <div class="image-wrapper">
+              <img src="image/WhatsApp Image 2025-10-16 at 22.52.52_a20e86be.jpg" alt="Employee 2" class="img-fluid">
+            </div>
+            <div class="card-body">
+              <h5>Sajid Islam Niloy</h5>
+              <div class="divider"></div>
+              <p class="text-muted mb-0">Co-Founder</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Employee 3 -->
+        <div class="col-md-4">
+          <div class="employee-card position-relative">
+            <div class="image-wrapper">
+              <img src="image/WhatsApp Image 2025-11-02 at 21.30.52_b435faad.jpg" alt="Employee 3" class="img-fluid">
+            </div>
+            <div class="card-body">
+              <h5>Mujahid Hasan</h5>
+              <div class="divider"></div>
+              <p class="text-muted mb-0">Cyber Expert</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Employee 4 -->
+        <div class="col-md-4">
+          <div class="employee-card position-relative">
+            <div class="image-wrapper">
+              <img src="image/ju.jpg" alt="Employee 4" class="img-fluid">
+            </div>
+            <div class="card-body">
+              <h5>Jubayer Islam</h5>
+              <div class="divider"></div>
+              <p class="text-muted mb-0">Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copy this block ↑ to add more members -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="container-fluid footer-bg text-light py-4">
+    <div class="row text-center text-md-start">
+      <div class="col-md-3 mb-3">
+        <p class="mb-0">© 2025 All Rights Reserved.</p>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h5>Footer Menu</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-light">About</a></li>
+          <li><a href="#" class="text-decoration-none text-light">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h5>My Address</h5>
+        <p>Kotbari, Cumilla</p>
+      </div>
+      <div class="col-md-3">
+        <h5>Social Media</h5>
+        <a href="https://www.facebook.com/aminulislam.amman.9" target="_blank" class="text-light me-2"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="https://www.youtube.com/@ammanoffical" target="_blank" class="text-light me-2"><i class="bi bi-youtube fs-4 text-danger"></i></a>
+        <a href="https://www.instagram.com/meowlover321/" target="_blank" class="text-light me-2"><i class="bi bi-instagram fs-4 text-warning"></i></a>
+        <a href="https://x.com/home" target="_blank" class="text-light me-2"><i class="bi bi-twitter fs-4 text-info"></i></a>
+        <a href="https://www.linkedin.com/in/aminulislamamman/" target="_blank" class="text-light me-2"><i class="bi bi-linkedin fs-4 text-primary"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

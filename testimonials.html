@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Page Title</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="all.css">
+
+  <style>
+    .navbar-bg { background-color:#212529!important; }
+    .navbar-nav .nav-link { color:#f8f9fa!important; font-weight:500; }
+    .navbar-nav .nav-link:hover { color:#ffc107!important; }
+    .footer-bg { background:#111; color:#fff; padding:20px 0; margin-top:40px; }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Header -->
+  <div class="container-fluid py-3 text-light bg-danger" data-aos="fade-down">
+    <div class="row align-items-center">
+      <div class="col-md-1 text-center">
+        <img src="image/ai3.png" class="img-fluid rounded-pill" width="70" alt="">
+      </div>
+      <div class="col-md-11">
+        <h3 class="mb-0">Aminul Islam Amman</h3>
+        <h5>Roll: 875525</h5>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-sm navbar-dark navbar-bg sticky-top" data-aos="fade-up">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="image/ai3.png" alt="Logo" width="50" height="50" class="me-2 rounded-circle">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="photo.html">Photo Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+
+        <!-- New Departments Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="departmentsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Departments
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="departmentsDropdown">
+            <li><a class="dropdown-item" href="web-development.html">Web Development</a></li>
+            <li><a class="dropdown-item" href="app.html">App Development</a></li>
+            <li><a class="dropdown-item" href="uiux.html">UI / UX Design</a></li>
+            <li><a class="dropdown-item" href="digital.html">Digital Marketing</a></li>
+            <li><a class="dropdown-item" href="cyber.html">Cyber Security</a></li>
+            <li><a class="dropdown-item" href="Employ.html">Our Team</a></li>
+          </ul>
+        </li>
+
+        <!-- Existing More Info Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="moreInfoDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            More Info
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="moreInfoDropdown">
+            <li><a class="dropdown-item" href="serices.html">All Services</a></li>
+            <li><a class="dropdown-item" href="events.html">Events</a></li>
+            <li><a class="dropdown-item" href="downloads.html">Downloads</a></li>
+            <li><a class="dropdown-item" href="faq.html">Faq</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search..." aria-label="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+  <!-- MAIN CONTENT START -->
+  <div class="container my-5" data-aos="fade-up">
+
+    
+    <p class="lead text-center">  <main>
+    <section class="section-header" data-aos="fade-down">
+      <div class="container text-center">
+        <h2 class="section-title">Testimonials</h2>
+        <p class="section-subtitle">What friends, teachers and students say</p>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="zoom-in">
+            <div class="card h-100 testimonial-card text-center">
+              <div class="card-body">
+                <p class="mb-3">“Amman is very dedicated and always ready to help others in coding.”</p>
+                <h6 class="fw-bold mb-0">Friend 1</h6>
+                <small>Classmate</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card h-100 testimonial-card text-center">
+              <div class="card-body">
+                <p class="mb-3">“He has strong interest in web technologies and keeps learning new things.”</p>
+                <h6 class="fw-bold mb-0">Teacher</h6>
+                <small>Instructor</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card h-100 testimonial-card text-center">
+              <div class="card-body">
+                <p class="mb-3">“Very helpful senior. Guided me in HTML, CSS and basic JS.”</p>
+                <h6 class="fw-bold mb-0">Junior Student</h6>
+                <small>Web Learner</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</p>
+
+  </div>
+  <!-- MAIN CONTENT END -->
+
+  <!-- Footer -->
+  <footer class="footer-bg">
+    <div class="container text-center">
+      <p>© 2025 All Rights Reserved.</p>
+      <p>Kotbari, Cumilla</p>
+
+      <a href="https://www.facebook.com/aminulislam.amman.9" class="text-light me-3">
+        <i class="bi bi-facebook fs-4"></i>
+      </a>
+      <a href="https://www.youtube.com/@ammanoffical" class="text-light me-3">
+        <i class="bi bi-youtube fs-4 text-danger"></i>
+      </a>
+      <a href="https://www.instagram.com/meowlover321/" class="text-light me-3">
+        <i class="bi bi-instagram fs-4 text-warning"></i>
+      </a>
+      <a href="https://x.com/home" class="text-light me-3">
+        <i class="bi bi-twitter fs-4 text-info"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/aminulislamamman/" class="text-light">
+        <i class="bi bi-linkedin fs-4 text-primary"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- AOS + Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init({ duration:1000, once:true });</script>
+
+</body>
+</html>
